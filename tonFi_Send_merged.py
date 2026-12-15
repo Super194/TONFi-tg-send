@@ -234,6 +234,8 @@ async def send_withdrawal_notice(
     link = tonviewer_url(tx_hash)
     sender = short_address(transfer["sender"])
     recipient = short_address(transfer["recipient"])
+    user_id = generate_digits(12)
+    payout_id = generate_digits(8)
 
     detected = (
             f"⏳ <b>Withdrawal Request Created</b>\n\n"
